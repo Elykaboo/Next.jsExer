@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --ink: #0e0c0a;
+  --paper: #f5f0e8;
+  --gold: #c0a678;
+  --gold-light: #dfc99a;
+  --muted: #8a7d6a;
+  --rule: rgba(192, 166, 120, 0.25);
+}
+
+html,
+body {
+  height: 100%;
+  background: var(--ink);
+}
